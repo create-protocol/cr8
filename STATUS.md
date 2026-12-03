@@ -1,6 +1,6 @@
 # Create Protocol — Phase 1 Status
 
-_Auto-generated at 2026-12-02T10:17:17Z. Source: `scripts/build_status.py`._
+_Auto-generated at 2026-12-03T12:41:57Z. Source: `scripts/build_status.py`._
 _Machine-readable: [`status.json`](./status.json)._
 
 ## Network
